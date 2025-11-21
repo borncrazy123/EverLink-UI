@@ -1,0 +1,13 @@
+{
+  "name": "EverLink-UI",
+  "version": "1.0.0",
+  "description": "EverLink UI - Tailwind CSS based management interface",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
+    "build:prod": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}
+
